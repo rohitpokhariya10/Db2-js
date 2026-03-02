@@ -213,3 +213,36 @@ select option {
 .all{
     border-bottom: 2px solid white;
 }
+.type-selector {
+  display: flex;
+  border: 1px solid #262626;
+  background: #0a0a0a;
+  
+}
+
+.radio-label {
+  flex: 1;
+  cursor: pointer;
+}
+
+.radio-label input {
+  display: none;
+}
+
+.custom-radio {
+  display: block;
+  text-align: center;
+  padding: 10px 0;
+  font-size: 14px;
+  letter-spacing: 1px;
+  background: #0a0a0a;
+  color: #a3a3a3;
+  transition: 0.2s ease;
+}
+
+/* Active state */
+.radio-label input:checked + .custom-radio {
+  background: #d9d9d9;
+  color: #000;
+  font-weight: 600;
+}
